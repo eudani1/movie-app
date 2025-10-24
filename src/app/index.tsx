@@ -186,11 +186,9 @@ export const styles = StyleSheet.create({
   movieItemGrid: {
     flex: 1,
     margin: 6,
-    // Calcula a largura para caber 3 itens com margem (33.33% - margem)
     maxWidth: '31.33%', 
     alignItems: 'center',
   },
-  // FIM ESTILOS DE GRID
   posterPath: {
     width: '100%',
     aspectRatio: 144 / 210,
